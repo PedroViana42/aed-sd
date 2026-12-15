@@ -16,4 +16,4 @@ O receptor antigo iniciava ffplay com `-fflags nobuffer`, `-flags low_delay`, `-
 
 ## Validação
 
-Os testes automatizados confirmam identificação/decodificação das trilhas com a nova linha de comando. A audição real do tom no dispositivo de saída precisa ser confirmada pelo usuário; não declarar o problema resolvido antes dessa confirmação.
+Os testes automatizados confirmam identificação/decodificação das trilhas com a nova linha de comando. Em 15/12/2026, o usuário confirmou a reprodução audível simultânea com o vídeo na demonstração local. A causa foi tratada e a reprodução foi confirmada nesse ambiente.

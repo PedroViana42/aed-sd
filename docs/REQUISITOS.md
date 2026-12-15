@@ -10,7 +10,7 @@ Estados descrevem as verificações executadas neste ambiente. Decodificação p
 | RF04 | Configurar porta | Porta igual e válida nas duas pontas | Unitário + teste localhost | Verificado no harness; uma porta transporta o mux |
 | RF05 | Iniciar/interromper | Encerrar e retomar fluxo | Harness de retomada + parada pelos botões da GUI | Verificado no host; sem teste entre máquinas |
 | RF06 | Receber/reproduzir vídeo | H.264 decodifica e imagem visível no player | FFmpeg framemd5 + observação manual ffplay | Decodificação verificada; barras de cor vistas numa execução exploratória |
-| RF07 | Receber/reproduzir áudio | AAC decodifica e som audível | PCM decodificado + audição manual | Decodificação verificada; som perceptível pendente |
+| RF07 | Receber/reproduzir áudio | AAC decodifica e som audível | PCM + confirmação auditiva manual do usuário | Verificado em localhost junto com o vídeo; confirmação reportada em 15/12/2026 |
 | RF08 | Informar estado | GUI apresenta estados de execução | Exercício manual das duas GUIs | Verificado em inspeção: Parado, Aguardando fluxo UDP e Transmitindo |
 | RF09 | Resolução e taxa | 4 s em cada perfil, três repetições | 480p/15, 720p/30, 1080p/30 | Verificado; todos atingiram o FPS configurado neste host |
 | RF10 | Fontes sintéticas | Fluxos de vídeo/áudio sintéticos decodificam | Socket UDP + FFmpeg | Verificado para as fontes sintéticas |

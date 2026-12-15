@@ -38,7 +38,7 @@ Frames/FPS foram contados a partir da saída framemd5 do decodificador. AAC foi 
 
 Os codecs foram identificados e decodificados nas nove execuções. A taxa de payload é maior que o alvo de vídeo de 1200 kb/s porque inclui AAC e encapsulamento MPEG-TS. A variação da CPU, particularmente a 1080p, indica que estas execuções curtas não estabelecem uma carga estável. Em ensaio adicional, dois segmentos de dois segundos, separados por pausa de 0,75 s, geraram 318 datagramas em cada segmento e 60 quadros decodificados pelo receptor que permaneceu ativo.
 
-Os resultados de tabela medem decodificação automatizada a partir do payload recebido por UDP localhost, não sincronismo A/V percebido. Em uma demonstração manual separada, foi observada imagem no ffplay; o áudio audível não foi confirmado nem cronometrado. Não foi realizada comunicação entre dois computadores. Os dados completos e logs estão em `evidencias/`.
+Os resultados de tabela medem decodificação automatizada a partir do payload recebido por UDP localhost, não sincronismo A/V medido. Em 15/12/2026, o usuário confirmou áudio e vídeo simultâneos numa demonstração manual em localhost. Não foi realizada comunicação entre dois computadores nem medição de latência. Os dados completos e logs estão em `evidencias/`.
 
 ## 5. Conclusão
 

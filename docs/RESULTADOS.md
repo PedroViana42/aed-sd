@@ -22,14 +22,14 @@ Um ensaio enviou dois segmentos sintéticos de 2 s pela mesma porta, com pausa d
 
 ## Reprodução perceptível observada
 
-Em uma demonstração manual da GUI, com o receptor iniciado primeiro, o ffplay exibiu as barras sintéticas de cor. Em uma tentativa exploratória separada iniciada com o emissor antes do receptor, a janela de mensagens mostrou erros H.264 de PPS ausente até chegar um quadro-chave com cabeçalhos. Os botões Iniciar/Interromper e os estados Parado, Aguardando fluxo UDP e Transmitindo foram inspecionados; ao parar o emissor, o estado permaneceu Parado após uma correção no monitor de processo. Isso demonstra imagem visível e ciclo básico de interface numa execução, mas não uma repetição controlada nem latência mensurada. A audição do sinal não foi confirmada. O ensaio ocorreu no mesmo computador; não é evidência de comunicação entre hosts.
+Em uma demonstração manual da GUI, com o receptor iniciado primeiro, o ffplay exibiu as barras sintéticas de cor. Em 15/12/2026, o usuário confirmou que ouviu o áudio junto com o vídeo nessa demonstração. Em uma tentativa exploratória separada iniciada com o emissor antes do receptor, a janela de mensagens mostrou erros H.264 de PPS ausente até chegar um quadro-chave com cabeçalhos. Os botões Iniciar/Interromper e os estados Parado, Aguardando fluxo UDP e Transmitindo foram inspecionados; ao parar o emissor, o estado permaneceu Parado após uma correção no monitor de processo. A confirmação A/V é uma verificação manual reportada pelo usuário, sem captura anexada e sem medição de latência. O ensaio ocorreu no mesmo computador; não é evidência de comunicação entre hosts.
 
 ## Matriz dos resultados
 
 - **Decodificação automatizada:** verificada para os três perfis e AAC/H.264, via FFmpeg e saída de arquivo/PCM.
 - **Transmissão UDP localhost:** verificada pelo recebimento de datagramas no socket relay do harness.
-- **Reprodução perceptível no ffplay:** vídeo visto numa demonstração exploratória; áudio audível ainda não confirmado e latência não medida.
+- **Reprodução perceptível no ffplay:** áudio e vídeo simultâneos confirmados pelo usuário numa demonstração em localhost; latência não medida.
 - **Transmissão entre computadores físicos:** não verificada; requer ensaio LAN e configuração de firewall.
 - **Latência ponta a ponta, perda, jitter e bitrate físico de interface:** não medidos. O bitrate de payload UDP não é latência ou taxa Ethernet.
 
-Nenhuma das medições é generalizável para outra máquina ou rede. Não foi coletada evidência visual/sonora nem foram simulados atraso e perda.
+Nenhuma das medições é generalizável para outra máquina ou rede. Não foi salva captura da demonstração manual nem foram simulados atraso e perda.
