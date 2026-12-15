@@ -1,0 +1,119 @@
+METRICAS
+{'porta': 50063, 'duracao_real_s': 4.437881200003176, 'frames_video_decodificados': 120, 'fps_decodificado': 30.0, 'bytes_audio_pcm_decodificado': 387072, 'h264_identificado': True, 'aac_identificado': True, 'h264_decodificado': True, 'aac_decodificado': True, 'bytes_mpegts_emissor': 738464, 'datagramas_udp_recebidos': 621, 'bytes_udp_recebidos': 738464, 'bitrate_udp_payload_kbps': 1629.3980239197576, 'erro_relay': '', 'cpu_media_percent_1_nucleo': 22.885357994695156, 'memoria_pico_mb': 104.3671875, 'codigo_emissor': 0, 'codigos_emissores': '0', 'codigo_receptor': 0, 'segmentos_enviados': 1, 'pausa_entre_segmentos_s': 0, 'datagramas_por_segmento': '621', 'retomada_verificada': True, 'ok': True}
+
+EMISSOR STDERR
+
+EMISSOR PROGRESS
+frame=31
+fps=0.00
+stream_0_0_q=44.0
+bitrate=1478.8kbits/s
+total_size=191008
+out_time_us=1033333
+out_time_ms=1033333
+out_time=00:00:01.033333
+dup_frames=0
+drop_frames=0
+speed=1.98x
+progress=continue
+frame=46
+fps=44.23
+stream_0_0_q=44.0
+bitrate=1450.7kbits/s
+total_size=278052
+out_time_us=1533333
+out_time_ms=1533333
+out_time=00:00:01.533333
+dup_frames=0
+drop_frames=0
+speed=1.47x
+progress=continue
+frame=61
+fps=39.49
+stream_0_0_q=41.0
+bitrate=1433.5kbits/s
+total_size=364344
+out_time_us=2033333
+out_time_ms=2033333
+out_time=00:00:02.033333
+dup_frames=0
+drop_frames=0
+speed=1.32x
+progress=continue
+frame=77
+fps=37.43
+stream_0_0_q=45.0
+bitrate=1479.6kbits/s
+total_size=474700
+out_time_us=2566667
+out_time_ms=2566667
+out_time=00:00:02.566667
+dup_frames=0
+drop_frames=0
+speed=1.25x
+progress=continue
+frame=92
+fps=35.57
+stream_0_0_q=45.0
+bitrate=1452.2kbits/s
+total_size=556668
+out_time_us=3066667
+out_time_ms=3066667
+out_time=00:00:03.066667
+dup_frames=0
+drop_frames=0
+speed=1.19x
+progress=continue
+frame=108
+fps=34.96
+stream_0_0_q=45.0
+bitrate=1456.8kbits/s
+total_size=655556
+out_time_us=3600000
+out_time_ms=3600000
+out_time=00:00:03.600000
+dup_frames=0
+drop_frames=0
+speed=1.17x
+progress=continue
+frame=120
+fps=33.90
+stream_0_0_q=45.0
+bitrate=1476.9kbits/s
+total_size=738464
+out_time_us=4000000
+out_time_ms=4000000
+out_time=00:00:04.000000
+dup_frames=0
+drop_frames=0
+speed=1.13x
+progress=end
+
+RECEPTOR FFmpeg
+Input #0, mpegts, from 'pipe:0':
+  Duration: N/A, start: 1.400000, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : Service01
+      service_provider: FFmpeg
+  Stream #0:0[0x100]: Video: h264 (Constrained Baseline) ([27][0][0][0] / 0x001B), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 30 fps, 30 tbr, 90k tbn
+  Stream #0:1[0x101]: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, mono, fltp, 98 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> rawvideo (native))
+  Stream #0:1 -> #1:0 (aac (native) -> pcm_s16le (native))
+Output #1, s16le, to 'C:\Users\AmonA\AppData\Local\Temp\aed-stream-5r52lz9l\audio.s16le':
+  Metadata:
+    encoder         : Lavf61.1.100
+  Stream #1:0: Audio: pcm_s16le, 48000 Hz, mono, s16, 768 kb/s
+      Metadata:
+        encoder         : Lavc61.3.100 pcm_s16le
+Output #0, framemd5, to 'C:\Users\AmonA\AppData\Local\Temp\aed-stream-5r52lz9l\video.framemd5':
+  Metadata:
+    encoder         : Lavf61.1.100
+  Stream #0:0: Video: rawvideo (I420 / 0x30323449), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 746496 kb/s, 30 fps, 30 tbn
+      Metadata:
+        encoder         : Lavc61.3.100 rawvideo
+[out#0/framemd5 @ 000001d30cdc3600] video:364500KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+[out#1/s16le @ 000001d30cdc1780] video:0KiB audio:378KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  120 fps=0.0 q=-0.0 Lsize=      10KiB time=00:00:04.03 bitrate=  19.5kbits/s speed= 8.2x    
+

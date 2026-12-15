@@ -1,0 +1,4 @@
+# A interface executável usa somente a biblioteca padrão do Python.
+# Instale FFmpeg (ffmpeg e ffplay) separadamente; consulte README.md.
+# Dependência do harness de medição de CPU/RAM:
+psutil>=5.9

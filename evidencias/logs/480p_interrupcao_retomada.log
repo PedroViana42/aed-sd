@@ -1,0 +1,112 @@
+METRICAS
+{'porta': 59875, 'duracao_real_s': 4.447593900000356, 'frames_video_decodificados': 60, 'fps_decodificado': 15.0, 'bytes_audio_pcm_decodificado': 389120, 'h264_identificado': True, 'aac_identificado': True, 'h264_decodificado': True, 'aac_decodificado': True, 'bytes_mpegts_emissor': 389536, 'datagramas_udp_recebidos': 634, 'bytes_udp_recebidos': 779072, 'bitrate_udp_payload_kbps': 1909.2961077072925, 'erro_relay': '', 'cpu_media_percent_1_nucleo': 13.349914883190042, 'memoria_pico_mb': 57.07421875, 'codigo_emissor': 0, 'codigos_emissores': '0;0', 'codigo_receptor': 0, 'segmentos_enviados': 2, 'pausa_entre_segmentos_s': 0.75, 'datagramas_por_segmento': '317;317', 'retomada_verificada': True, 'ok': True}
+
+EMISSOR STDERR
+
+EMISSOR PROGRESS
+frame=16
+fps=0.00
+stream_0_0_q=26.0
+bitrate=1584.8kbits/s
+total_size=211312
+out_time_us=1066667
+out_time_ms=1066667
+out_time=00:00:01.066667
+dup_frames=0
+drop_frames=0
+speed=2.05x
+progress=continue
+frame=23
+fps=22.17
+stream_0_0_q=26.0
+bitrate=1532.1kbits/s
+total_size=293656
+out_time_us=1533333
+out_time_ms=1533333
+out_time=00:00:01.533333
+dup_frames=0
+drop_frames=0
+speed=1.48x
+progress=continue
+frame=30
+fps=19.14
+stream_0_0_q=27.0
+bitrate=1558.1kbits/s
+total_size=389536
+out_time_us=2000000
+out_time_ms=2000000
+out_time=00:00:02.000000
+dup_frames=0
+drop_frames=0
+speed=1.28x
+progress=end
+frame=16
+fps=0.00
+stream_0_0_q=26.0
+bitrate=1584.8kbits/s
+total_size=211312
+out_time_us=1066667
+out_time_ms=1066667
+out_time=00:00:01.066667
+dup_frames=0
+drop_frames=0
+speed=2.07x
+progress=continue
+frame=23
+fps=22.38
+stream_0_0_q=26.0
+bitrate=1532.1kbits/s
+total_size=293656
+out_time_us=1533333
+out_time_ms=1533333
+out_time=00:00:01.533333
+dup_frames=0
+drop_frames=0
+speed=1.49x
+progress=continue
+frame=30
+fps=19.05
+stream_0_0_q=27.0
+bitrate=1558.1kbits/s
+total_size=389536
+out_time_us=2000000
+out_time_ms=2000000
+out_time=00:00:02.000000
+dup_frames=0
+drop_frames=0
+speed=1.27x
+progress=end
+
+RECEPTOR FFmpeg
+[mpegts @ 000001ef53c1b800] Packet corrupt (stream = 0, dts = 301920).
+[mpegts @ 000001ef53c1b800] DTS 127920 < 301920 out of order
+Input #0, mpegts, from 'pipe:0':
+  Duration: N/A, start: 1.400000, bitrate: N/A
+  Program 1 
+    Metadata:
+      service_name    : Service01
+      service_provider: FFmpeg
+  Stream #0:0[0x100]: Video: h264 (Constrained Baseline) ([27][0][0][0] / 0x001B), yuv420p(progressive), 854x480 [SAR 1:1 DAR 427:240], 15 fps, 15 tbr, 90k tbn
+  Stream #0:1[0x101]: Audio: aac (LC) ([15][0][0][0] / 0x000F), 48000 Hz, mono, fltp, 99 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> rawvideo (native))
+  Stream #0:1 -> #1:0 (aac (native) -> pcm_s16le (native))
+Output #1, s16le, to 'C:\Users\AmonA\AppData\Local\Temp\aed-stream-yhehjv5q\audio.s16le':
+  Metadata:
+    encoder         : Lavf61.1.100
+  Stream #1:0: Audio: pcm_s16le, 48000 Hz, mono, s16, 768 kb/s
+      Metadata:
+        encoder         : Lavc61.3.100 pcm_s16le
+[in#0/mpegts @ 000001ef53c1b480] corrupt input packet in stream 0
+Output #0, framemd5, to 'C:\Users\AmonA\AppData\Local\Temp\aed-stream-yhehjv5q\video.framemd5':
+  Metadata:
+    encoder         : Lavf61.1.100
+  Stream #0:0: Video: rawvideo (I420 / 0x30323449), yuv420p(progressive), 854x480 [SAR 1:1 DAR 427:240], q=2-31, 73785 kb/s, 15 fps, 15 tbn
+      Metadata:
+        encoder         : Lavc61.3.100 rawvideo
+[vist#0:0/h264 @ 000001ef549f5580] timestamp discontinuity (stream id=256): -2000001, new offset= 2000001
+[s16le @ 000001ef5483e100] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 96256 >= 96000
+[out#0/framemd5 @ 000001ef545b9100] video:36028KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+[out#1/s16le @ 000001ef546d4b00] video:0KiB audio:380KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=   60 fps=0.0 q=-0.0 Lsize=       5KiB time=00:00:04.00 bitrate=  10.0kbits/s speed=71.9x    
+

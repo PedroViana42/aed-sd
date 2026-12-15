@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+evidencias/*.log
+evidencias/*.csv
+!evidencias/metricas.csv

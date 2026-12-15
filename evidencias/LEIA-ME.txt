@@ -1,0 +1,7 @@
+EVIDÊNCIAS DE EXECUÇÃO
+
+metricas.csv contém 9 ensaios contínuos (3 repetições por resolução/FPS) e 1 ensaio de interrupção/retomada. O harness mede bytes de payload UDP localhost e encaminha os datagramas sem alteração ao FFmpeg receptor por pipe para verificar a decodificação H.264/AAC. CPU/RAM excluem o relay Python. A coluna de bitrate não inclui cabeçalhos UDP/IP/Ethernet.
+
+logs/ contém os logs do emissor, o progresso FFmpeg e o reconhecimento/mapeamento de codecs no receptor para cada ensaio.
+
+Foi observada imagem no ffplay durante uma execução manual. Som perceptível, latência ponta a ponta, perda/jitter e rede entre computadores não foram verificados.
